@@ -25,33 +25,35 @@ On the 2A03's bass channel, you can't use more than a triangle wave.
  /    \  /    \  /    \  /    \  /    \  /    \  /    \  /    \ 
 /      \/      \/      \/      \/      \/      \/      \/      \
 ```
-On the 8C06's, you can have four volume cycles like the game boy and a sine wave.
+On the 8C06's, you can have four volume cycles like the Game Boy.
 ```
 Duty 0:
+
+________________________________________________________________
+
+
+On duty 0, it's almost silent.
+```
+```
+Duty 1:
 
   /¯¯\    /¯¯\    /¯¯\    /¯¯\    /¯¯\    /¯¯\    /¯¯\    /¯¯\  
 _/    \__/    \__/    \__/    \__/    \__/    \__/    \__/    \_
 
 ```
 ```
-Duty 1:
+Duty 2:
    __      __      __      __      __      __      __      __   
   /  \    /  \    /  \    /  \    /  \    /  \    /  \    /  \  
  /    \  /    \  /    \  /    \  /    \  /    \  /    \  /    \ 
 ¯      ¯¯      ¯¯      ¯¯      ¯¯      ¯¯      ¯¯      ¯¯      ¯
 ```
 ```
-Duty 2:
+Duty 3:
    /\      /\      /\      /\      /\      /\      /\      /\   
   /  \    /  \    /  \    /  \    /  \    /  \    /  \    /  \  
  /    \  /    \  /    \  /    \  /    \  /    \  /    \  /    \ 
 /      \/      \/      \/      \/      \/      \/      \/      \
 ```
-```
-Duty 3 :
-  ┌¯¯┐    ┌¯¯┐    ┌¯¯┐    ┌¯¯┐    ┌¯¯┐    ┌¯¯┐    ┌¯¯┐    ┌¯¯┐  
-  /  \    /  \    /  \    /  \    /  \    /  \    /  \    /  \  
- /    \  /    \  /    \  /    \  /    \  /    \  /    \  /    \ 
-_┘    └__┘    └__┘    └__┘    └__┘    └__┘    └__┘    └__┘    └_
-On duty 3, it uses a sine wave.
-```
+On the 2A03, you can only have 16 noise pitches.
+On the 8C06, I stole the code from Eulyderg's 5E01 to get 32.
