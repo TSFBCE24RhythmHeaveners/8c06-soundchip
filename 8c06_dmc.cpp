@@ -6,7 +6,7 @@
 
 namespace xgm
 {
-  const UINT32 I8C06_DMC::wavlen_table[2][32] = {
+  const unsigned int I8C06_DMC::wavlen_table[2][32] = {
   { // NTSC
     4,5,6,7,9,12,15,19,23,29,37,46,58,72,91,114,142,178,222,278,348,435,544,681,851,1064,1331,1664,2081,2602,3253,4068
   },
@@ -195,7 +195,7 @@ namespace xgm
       }
     }
 
-    unsigned int ret = tritbl[tphase];
+    unsigned int ret = wavtbl[tduty][tphase];
     return ret;
   }
 
